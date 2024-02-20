@@ -21,4 +21,5 @@ Welcome to the DataViz wiki!
 1. Guides 
 
 
-[Grammar of Graphics ](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://ucsb-bren.github.io/ESM296-3W-2016/refs/lit/Wickham%20-%202010%20-%20A%20Layered%20Grammar%20of%20Graphics.pdf)
+[Grammar of Graphics ] (https://ucsb-bren.github.io/ESM296-3W-2016/refs/lit/Wickham%20-%202010%20-%20A%20Layered%20Grammar%20of%20Graphics.pdf)
+
