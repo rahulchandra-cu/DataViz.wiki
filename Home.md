@@ -2,10 +2,10 @@ Welcome to the DataViz wiki!
 
 # Grammar of Graphics 
 
-1. Data
-1. Aesthetics 
-1. Scale
-1. Geometrics Objects 
-1. Statistics 
-1. Facet 
-1. Coordinate System
+1. Data - What is it that we are choosing to show 
+1. Aesthetics - How do we show it?
+1. Scale - How do we get from data to a visual representation? 
+1. Geometrics Objects  - What kind of Mark and what shape of mark are we using?
+1. Statistics - How do we preprocess or wrangle our data? 
+1. Facet - How do we choose to divide our data into multiple representations in our coordinate system
+1. Coordinate System - How to we choose to position our data ?
