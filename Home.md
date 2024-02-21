@@ -43,3 +43,6 @@ temporal | T | Date/time
 
 
 [Screenshot 2024-02-21 at 12 59 38 PM](https://github.com/rahulchandra-cu/DataViz/assets/110924297/93c04cec-7b9e-4b18-b699-2b88a2bc575e)
+
+
+![https://github.com/rahulchandra-cu/DataViz/blob/main/Bertin%20Semiology%20of%20Graphics%201.png](https://github.com/rahulchandra-cu/DataViz/blob/main/Bertin%20Semiology%20of%20Graphics%201.png)
