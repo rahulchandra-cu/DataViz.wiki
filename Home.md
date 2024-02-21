@@ -46,3 +46,8 @@ temporal | T | Date/time
 
 
 ![https://github.com/rahulchandra-cu/DataViz/blob/main/Bertin%20Semiology%20of%20Graphics%201.png](https://github.com/rahulchandra-cu/DataViz/blob/main/Bertin%20Semiology%20of%20Graphics%201.png)
+
+
+![Betlin ](https://github.com/rahulchandra-cu/DataViz/blob/main/Bertin%20Semiology%20of%20Graphics.png)
+
+![Betlin2](https://github.com/rahulchandra-cu/DataViz/blob/main/Betlin%20Semiology%202.png)
