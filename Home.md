@@ -17,6 +17,11 @@ Welcome to the DataViz wiki!
 1. Transformation 
 1. Marks 
 
+
+
+
+
+
 # Encoding 
 
 <pre class="jupyter-nb-cells-json">[{"metadata":{},"cell_type":"markdown","source":"One of the central ideas of Altair is that the library will **choose good defaults for your data type**.\n\nThe basic data types supported by Altair are as follows:\n\n
@@ -36,3 +41,5 @@ temporal | T | Date/time
 
 [Grammar of Graphics ] (https://ucsb-bren.github.io/ESM296-3W-2016/refs/lit/Wickham%20-%202010%20-%20A%20Layered%20Grammar%20of%20Graphics.pdf)
 
+
+[Screenshot 2024-02-21 at 12 59 38 PM](https://github.com/rahulchandra-cu/DataViz/assets/110924297/93c04cec-7b9e-4b18-b699-2b88a2bc575e)
