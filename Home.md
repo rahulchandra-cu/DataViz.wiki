@@ -16,6 +16,19 @@ Welcome to the DataViz wiki!
 1. Data
 1. Transformation 
 1. Marks 
+
+# Encoding 
+
+<pre class="jupyter-nb-cells-json">[{"metadata":{},"cell_type":"markdown","source":"One of the central ideas of Altair is that the library will **choose good defaults for your data type**.\n\nThe basic data types supported by Altair are as follows:\n\n
+Data Type | Code | Description
+-- | -- | --
+quantitative | Q | Numerical quantity (real-valued)
+nominal | N | Name / Unordered categorical
+ordinal | O | Ordered categorial
+temporal | T | Date/time
+
+\n\nWhen you specify data as a pandas dataframe, these types are **automatically determined** by Altair.\n\nWhen you specify data as a URL, you must **manually specify** data types for each of your columns."}]</pre>
+
 1. Encoding 
 1. Scale 
 1. Guides 
